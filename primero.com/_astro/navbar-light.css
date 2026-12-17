@@ -1,0 +1,81 @@
+/* Shared light navbar treatment used across all site pages. */
+#nav.nav {
+  color: #111827 !important;
+  background: rgba(255, 255, 255, 0.97) !important;
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+  --pw-on: #111827;
+  --pw-on-2: #334155;
+  --pw-on-3: #cbd5e1;
+  --pw-on-bg: #ffffff;
+}
+#nav.nav:before,
+#nav.nav.bare:before,
+#nav.nav.is-past:before,
+#nav.nav.at-top:before {
+  height: 72px;
+  background: rgba(255, 255, 255, 0.97) !important;
+  opacity: 1 !important;
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+}
+#nav.nav .brand-in { display: none !important; }
+#nav.nav .brand,
+#nav.nav .brand span,
+#nav.nav .nl,
+#nav.nav .links a,
+#nav.nav .lang,
+#nav.nav .cap > div > span {
+  color: #111827 !important;
+  font-family: var(--pw-font, "Rethink Sans"), system-ui, sans-serif !important;
+  font-size: 15px;
+  font-weight: 550;
+}
+#nav.nav .brand img { filter: none !important; }
+#nav.nav .nl:hover { color: #0052ff !important; }
+/* The landing landscape is reserved for the landing and Services hub heroes. */
+body.ref-page .ref-hero,
+body.ref-page .sv-hero { position:relative; isolation:isolate; }
+body.ref-page .ref-hero::before,
+body.ref-page .sv-hero::before { content:none; }
+body.ref-page .about-hero { background-image:none !important; }
+body.ref-page .service-hub .sh-hero { background-image:linear-gradient(90deg,rgba(4,18,44,.50),rgba(4,27,69,.30) 55%,rgba(4,20,51,.34)),url("hero-2000-claro2.CX2V0DLC.webp") !important; }
+#nav.nav .cta.pw-btn { position:relative; z-index:1; isolation:isolate; overflow:hidden; width:max-content; height:42px; min-height:42px; gap:8px; padding:0 5px 0 17px; font-size:13.5px; background:#e8f0ff !important; color:#111827 !important; border:0 !important; border-radius:999px !important; box-shadow:0 7px 18px rgba(0,82,255,.18); }
+#nav.nav .cta.pw-btn--fill, #nav.nav .cta.pw-btn--fill .pw-fill-ink { background-color:#e8f0ff !important; color:#111827 !important; }
+#nav.nav .cta.pw-btn > span:first-child { color:#111827 !important; }
+#nav.nav .cta.pw-btn .pw-btn-ic { width:1.8rem; height:1.8rem; background:#0b1220 !important; color:#fff !important; }
+@media(hover:hover){#nav.nav .cta.pw-btn:hover,#nav.nav .cta.pw-btn:hover .pw-fill-ink{background:#000 !important;background-color:#000 !important;color:#fff !important}#nav.nav .cta.pw-btn:hover>span:first-child{color:#fff !important}#nav.nav .cta.pw-btn:hover .pw-btn-ic{background:#fff !important;color:#000 !important}#nav.nav .cta.pw-btn:hover .pw-btn-ic svg{stroke:#000 !important}}
+#nav.nav{visibility:visible!important;animation:vmv-navbar-fade-in .72s cubic-bezier(.22,1,.36,1) .38s both!important}
+html.pre #nav.nav{opacity:0!important;visibility:hidden!important;animation:none!important;will-change:auto}
+#nav.nav .bar,#nav.nav .brand-out,#nav.nav .nav-cta,#nav.nav .links,#nav.nav .links .nl{opacity:1!important;visibility:visible!important;animation:none!important;animation-delay:0s!important}
+#nav.nav{will-change:opacity}
+@keyframes vmv-navbar-fade-in{from{opacity:0;translate:0 -6px}to{opacity:1;translate:0 0}}
+@media(prefers-reduced-motion:reduce){#nav.nav{animation:none!important;opacity:1!important;will-change:auto}}
+#nav.nav .drop,
+#nav.nav .drop * { color: #111827; }
+/* Inner pages: responsive tool cards, readable logos, and landing-style CTAs. */
+.ref-page .sv-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.ref-page .sv-card{min-width:0;box-sizing:border-box}
+.ref-page .sv-card h3{font-size:clamp(1rem,1.2vw,1.125rem);line-height:1.35;overflow-wrap:anywhere}
+.ref-page .sv-card p{font-size:clamp(.9rem,1.05vw,1rem);line-height:1.55;overflow-wrap:anywhere}
+.ref-page .sv-tool-logos{flex-wrap:wrap;min-width:0}
+.ref-page .sv-tool-logo{flex:0 0 clamp(40px,3.6vw,48px);width:clamp(40px,3.6vw,48px);height:clamp(40px,3.6vw,48px);max-width:100%;object-fit:contain}
+.ref-page img.sv-logo{display:block;width:min(100%,260px);height:auto;max-height:72px;object-fit:contain;object-position:left center}
+.ref-page a.ref-btn-primary,.ref-page a.ref-btn-secondary,.ref-page .about-button{box-sizing:border-box;min-height:52px;padding:0 26px;border-radius:999px;font-size:.95rem;line-height:1.1;transition:transform .38s cubic-bezier(.2,.8,.2,1),box-shadow .38s ease,filter .38s ease}
+.ref-page a.ref-btn-primary:hover,.ref-page a.ref-btn-secondary:hover,.ref-page .about-button:hover{transform:translateY(-2px) scale(1.015);box-shadow:0 12px 26px rgba(0,82,255,.2);filter:saturate(1.06)}
+.ref-page #nav.nav .cta.pw-btn{height:42px;min-height:42px;gap:8px;padding:0 5px 0 17px;font-size:13.5px;transition:transform .38s cubic-bezier(.2,.8,.2,1),box-shadow .38s ease,filter .25s ease}
+.ref-page #nav.nav .cta:hover{transform:translateY(-2px) scale(1.015);box-shadow:0 11px 25px rgba(0,82,255,.28);filter:saturate(1.08)}
+
+
+.ref-page #nav.nav .mtoggle{display:none!important;align-items:center!important;justify-content:center!important;width:42px!important;height:42px!important;border:1px solid #d5dfec!important;border-radius:12px!important;background:#fff!important;color:#0b1220!important;box-shadow:0 3px 12px rgba(15,23,42,.08);transition:background .2s ease,border-color .2s ease,box-shadow .2s ease}
+.ref-page #nav.nav .mtoggle:hover{background:#eff6ff!important;border-color:#9bbcff!important;box-shadow:0 5px 16px rgba(15,23,42,.12)}
+.ref-page #nav.nav .mtoggle:focus-visible{outline:3px solid rgba(0,82,255,.25);outline-offset:2px}
+.ref-page #nav.nav .mtoggle .vmv-burger i{background:#0b1220!important}
+@media(max-width:900px){.ref-page .sv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ref-page .sv-card{height:auto;min-height:0}}
+@media(max-width:600px){.ref-page .sv-grid{grid-template-columns:1fr;gap:12px}.ref-page .sv-card{padding:20px;border-radius:18px}.ref-page .sv-tool-logos{margin-bottom:14px}.ref-page a.ref-btn-primary,.ref-page a.ref-btn-secondary,.ref-page .about-button{min-height:50px;padding-inline:22px;font-size:.92rem}}
+@media(prefers-reduced-motion:reduce){.ref-page a.ref-btn-primary,.ref-page a.ref-btn-secondary,.ref-page .about-button,.ref-page #nav.nav .cta,.ref-page #nav.nav .cta .pw-btn-ic,.ref-page #nav.nav .cta .pw-fill-ink,.ref-page #nav.nav .mtoggle{transition:none!important}}
+@media(min-width:1024px){
+  .ref-page #nav.nav .bar .links{position:fixed;left:50%;top:calc(env(safe-area-inset-top,0px) + 6px);z-index:21;display:flex!important;align-items:center;justify-content:center;margin:0!important;transform:translateX(-50%)}
+  .ref-page #nav.nav .mtoggle{display:none!important}
+}
+@media(max-width:1023px){.ref-page #nav.nav .mtoggle{display:inline-flex!important}}
