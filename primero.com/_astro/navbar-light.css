@@ -71,6 +71,11 @@ html.pre #nav.nav{opacity:0!important;visibility:hidden!important;animation:none
 .ref-page #nav.nav .mtoggle:hover{background:#eff6ff!important;border-color:#9bbcff!important;box-shadow:0 5px 16px rgba(15,23,42,.12)}
 .ref-page #nav.nav .mtoggle:focus-visible{outline:3px solid rgba(0,82,255,.25);outline-offset:2px}
 .ref-page #nav.nav .mtoggle .vmv-burger i{background:#0b1220!important}
+/* Keep the mobile/tablet menu icon readable wherever the navbar sits on white. */
+@media(max-width:1023px){
+  #nav.nav .mtoggle{color:#0b1220!important}
+  #nav.nav .mtoggle .vmv-burger i{background:#0b1220!important}
+}
 @media(max-width:900px){.ref-page .sv-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ref-page .sv-card{height:auto;min-height:0}}
 @media(max-width:600px){.ref-page .sv-grid{grid-template-columns:1fr;gap:12px}.ref-page .sv-card{padding:20px;border-radius:18px}.ref-page .sv-tool-logos{margin-bottom:14px}.ref-page a.ref-btn-primary,.ref-page a.ref-btn-secondary,.ref-page .about-button{min-height:50px;padding-inline:22px;font-size:.92rem}}
 @media(prefers-reduced-motion:reduce){.ref-page a.ref-btn-primary,.ref-page a.ref-btn-secondary,.ref-page .about-button,.ref-page #nav.nav .cta,.ref-page #nav.nav .cta .pw-btn-ic,.ref-page #nav.nav .cta .pw-fill-ink,.ref-page #nav.nav .mtoggle{transition:none!important}}
