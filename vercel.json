@@ -1,6 +1,35 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "outputDirectory": "primero.com",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "vamvoratech.com" }],
+      "destination": "https://www.vamvoratech.com/:path*",
+      "permanent": true
+    },
+    { "source": "/index.html", "destination": "/", "permanent": true },
+    { "source": "/about", "destination": "/about.html", "permanent": true },
+    { "source": "/about/", "destination": "/about.html", "permanent": true },
+    { "source": "/contact", "destination": "/contact/", "permanent": true },
+    { "source": "/support", "destination": "/contact/", "permanent": true },
+    { "source": "/support/", "destination": "/contact/", "permanent": true },
+    { "source": "/pricing", "destination": "/contact/", "permanent": true },
+    { "source": "/services", "destination": "/services/", "permanent": true },
+    { "source": "/google-workspace", "destination": "/services/google-workspace/", "permanent": true },
+    { "source": "/microsoft-365", "destination": "/services/microsoft-365/", "permanent": true },
+    { "source": "/zoho", "destination": "/services/zoho-solutions/", "permanent": true },
+    { "source": "/services/cloud-solutions", "destination": "/services/", "permanent": true },
+    { "source": "/services/ai-solutions", "destination": "/services/it-cloud-management/", "permanent": true },
+    { "source": "/services/cybersecurity", "destination": "/services/it-cloud-management/", "permanent": true },
+    { "source": "/index.php/ai-solutions/", "destination": "/services/it-cloud-management/", "permanent": true },
+    { "source": "/blog", "destination": "/services/", "permanent": true },
+    { "source": "/blog/zero-trust-ransomware-defense-guide", "destination": "/services/it-cloud-management/", "permanent": true },
+    { "source": "/blog/microsoft-365-security-tenant-hardening", "destination": "/services/microsoft-365/", "permanent": true },
+    { "source": "/blog/google-workspace-collaboration-mastery", "destination": "/services/google-workspace/", "permanent": true },
+    { "source": "/blog/cloud-cost-governance-finops-strategies", "destination": "/services/it-cloud-management/", "permanent": true },
+    { "source": "/blog/practical-ai-business-automation-2026", "destination": "/services/it-cloud-management/", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/(.*)",
