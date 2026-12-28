@@ -4,41 +4,175 @@
   "redirects": [
     {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "vamvoratech.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "vamvoratech.com"
+        }
+      ],
       "destination": "https://www.vamvoratech.com/:path*",
       "permanent": true
     },
-    { "source": "/index.html", "destination": "/", "permanent": true },
-    { "source": "/about", "destination": "/about.html", "permanent": true },
-    { "source": "/about/", "destination": "/about.html", "permanent": true },
-    { "source": "/contact", "destination": "/contact/", "permanent": true },
-    { "source": "/support", "destination": "/contact/", "permanent": true },
-    { "source": "/support/", "destination": "/contact/", "permanent": true },
-    { "source": "/pricing", "destination": "/contact/", "permanent": true },
-    { "source": "/services", "destination": "/services/", "permanent": true },
-    { "source": "/google-workspace", "destination": "/services/google-workspace/", "permanent": true },
-    { "source": "/microsoft-365", "destination": "/services/microsoft-365/", "permanent": true },
-    { "source": "/zoho", "destination": "/services/zoho-solutions/", "permanent": true },
-    { "source": "/services/cloud-solutions", "destination": "/services/", "permanent": true },
-    { "source": "/services/ai-solutions", "destination": "/services/it-cloud-management/", "permanent": true },
-    { "source": "/services/cybersecurity", "destination": "/services/it-cloud-management/", "permanent": true },
-    { "source": "/index.php/ai-solutions/", "destination": "/services/it-cloud-management/", "permanent": true },
-    { "source": "/blog", "destination": "/services/", "permanent": true },
-    { "source": "/blog/zero-trust-ransomware-defense-guide", "destination": "/services/it-cloud-management/", "permanent": true },
-    { "source": "/blog/microsoft-365-security-tenant-hardening", "destination": "/services/microsoft-365/", "permanent": true },
-    { "source": "/blog/google-workspace-collaboration-mastery", "destination": "/services/google-workspace/", "permanent": true },
-    { "source": "/blog/cloud-cost-governance-finops-strategies", "destination": "/services/it-cloud-management/", "permanent": true },
-    { "source": "/blog/practical-ai-business-automation-2026", "destination": "/services/it-cloud-management/", "permanent": true }
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/about",
+      "destination": "/about.html",
+      "permanent": true
+    },
+    {
+      "source": "/about/",
+      "destination": "/about.html",
+      "permanent": true
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/support",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/support/",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/pricing",
+      "destination": "/contact/",
+      "permanent": true
+    },
+    {
+      "source": "/services",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/google-workspace",
+      "destination": "/services/google-workspace/",
+      "permanent": true
+    },
+    {
+      "source": "/microsoft-365",
+      "destination": "/services/microsoft-365/",
+      "permanent": true
+    },
+    {
+      "source": "/zoho",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/services/cloud-solutions",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/services/ai-solutions",
+      "destination": "/services/it-cloud-management/",
+      "permanent": true
+    },
+    {
+      "source": "/services/cybersecurity",
+      "destination": "/services/it-cloud-management/",
+      "permanent": true
+    },
+    {
+      "source": "/index.php/ai-solutions/",
+      "destination": "/services/it-cloud-management/",
+      "permanent": true
+    },
+    {
+      "source": "/blog",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/zero-trust-ransomware-defense-guide",
+      "destination": "/services/it-cloud-management/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/microsoft-365-security-tenant-hardening",
+      "destination": "/services/microsoft-365/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/google-workspace-collaboration-mastery",
+      "destination": "/services/google-workspace/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/cloud-cost-governance-finops-strategies",
+      "destination": "/services/it-cloud-management/",
+      "permanent": true
+    },
+    {
+      "source": "/blog/practical-ai-business-automation-2026",
+      "destination": "/services/it-cloud-management/",
+      "permanent": true
+    },
+    {
+      "source": "/services/zoho-solutions",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/services/domain-web-hosting",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/product/zoho-solutions.html",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/product/domain-hosting.html",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/product/domain-management.html",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/product/domain-web-hosting.html",
+      "destination": "/services/",
+      "permanent": true
+    }
   ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "DENY" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()" },
-        { "key": "Content-Security-Policy", "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self' https://docs.google.com; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://vamvora.com https://www.gstatic.com https://ssl.gstatic.com https://static2.sharepointonline.com https://upload.wikimedia.org https://www.zohowebstatic.com https://raw.githubusercontent.com https://pub-55e25e791da94154ae6a31a8a2330b74.r2.dev; font-src 'self' data:; connect-src 'self' https://api.emailjs.com https://api.botpoison.com https://unpkg.com; frame-src 'self' https://www.google.com https://maps.google.com; media-src 'self' blob: https:; worker-src 'self' blob:; manifest-src 'self' https://vamvora.com; upgrade-insecure-requests" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; form-action 'self' https://docs.google.com; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://vamvora.com https://www.gstatic.com https://ssl.gstatic.com https://static2.sharepointonline.com https://upload.wikimedia.org https://www.zohowebstatic.com https://raw.githubusercontent.com https://pub-55e25e791da94154ae6a31a8a2330b74.r2.dev; font-src 'self' data:; connect-src 'self' https://api.emailjs.com https://api.botpoison.com https://unpkg.com; frame-src 'self' https://www.google.com https://maps.google.com; media-src 'self' blob: https:; worker-src 'self' blob:; manifest-src 'self' https://vamvora.com; upgrade-insecure-requests"
+        }
       ]
     }
   ]
