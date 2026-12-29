@@ -3,11 +3,11 @@ const fs = require('node:fs');
 const path = require('node:path');
 const root = path.join(__dirname, '..', 'primero.com');
 const pages = {
-  'index.html': ['Vamvora Technologies | Google Workspace & Microsoft 365 Services in Erode', 'Explore Google Workspace, Microsoft 365 and business IT support from Vamvora Technologies in Erode, Tamil Nadu. Get setup, migration and ongoing assistance.'],
+  'index.html': ['Vamvora Technologies | Google Workspace & Microsoft 365 Services in Erode', 'Vamvora Technologies, a Google Cloud Partner, offers Google Workspace and Microsoft 365 setup, migration and IT support in Erode, Tamil Nadu.'],
   'about.html': ['About Vamvora Technologies | Business IT Solutions India', 'Meet Vamvora Technologies, an Erode-based business technology provider supporting cloud productivity, business email and IT operations in India.'],
   'contact/index.html': ['Contact Vamvora Technologies | Erode Tamil Nadu', 'Contact Vamvora Technologies in Erode, Tamil Nadu for Google Workspace, Microsoft 365 and IT support enquiries. Discuss setup, migration and ongoing support.'],
   'services/index.html': ['Business IT & Cloud Services India | Vamvora', 'Explore Google Workspace, Microsoft 365 and IT and cloud management services from Vamvora Technologies in Erode, Tamil Nadu.'],
-  'services/google-workspace/index.html': ['Google Workspace Setup & Migration Services India | Vamvora', 'Explore Google Workspace setup, business email migration, licensing and renewal support from Vamvora Technologies in Erode, Tamil Nadu and across India.'],
+  'services/google-workspace/index.html': ['Google Workspace Setup & Migration Services India | Vamvora', 'Vamvora Technologies is an official Google reseller and Google Cloud Partner offering Workspace setup, migration, licensing and renewals in India.'],
   'services/microsoft-365/index.html': ['Microsoft 365 Business Solutions & Licensing | Vamvora', 'Get Microsoft 365 licensing guidance, business email migration, Teams setup and ongoing support from Vamvora Technologies in Tamil Nadu and across India.'],
   'services/it-cloud-management/index.html': ['IT Support & Cloud Management Services India | Vamvora', 'Vamvora Technologies provides business IT support, cloud administration and infrastructure assistance from Erode, Tamil Nadu for businesses across India.']
 };
