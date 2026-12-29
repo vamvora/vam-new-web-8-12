@@ -1,25 +1,42 @@
-/* Keep the menu readable over both light and dark page backgrounds. */
+/* Shared mobile menu. The lines have their own dimensions on every page. */
 @media (max-width: 1023px) {
-  #nav.nav .mtoggle {
+  #nav.nav #navDots.mtoggle {
     display: inline-flex !important;
     align-items: center !important;
     justify-content: center !important;
-    width: 42px !important;
-    height: 42px !important;
-    flex: 0 0 42px;
-    background: #fff !important;
-    color: #0b1220 !important;
-    border: 1px solid #cbd5e1 !important;
-    border-radius: 12px !important;
-    box-shadow: 0 2px 8px rgba(11, 18, 32, .16);
+    width: 44px !important;
+    height: 44px !important;
+    flex: 0 0 44px;
+    padding: 0 !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
     opacity: 1 !important;
     visibility: visible !important;
+    color: var(--vmv-menu-ink, #0b1220) !important;
   }
-  #nav.nav .mtoggle .vmv-burger i {
-    background: #0b1220 !important;
+  #nav.nav #navDots .vmv-burger {
+    display: flex !important;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+    width: 24px;
+    height: 24px;
+    color: inherit !important;
+    visibility: visible !important;
   }
-  #nav.nav .mtoggle:focus-visible {
-    outline: 3px solid #0052ff;
+  #nav.nav #navDots .vmv-burger i {
+    display: block !important;
+    width: 24px !important;
+    height: 2px !important;
+    flex: 0 0 2px;
+    background: currentColor !important;
+    border-radius: 2px;
+    visibility: visible !important;
+  }
+  #nav.nav #navDots:focus-visible {
+    outline: 2px solid currentColor;
     outline-offset: 3px;
   }
 }
