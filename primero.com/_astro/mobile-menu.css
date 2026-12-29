@@ -1,0 +1,25 @@
+/* Keep the menu readable over both light and dark page backgrounds. */
+@media (max-width: 1023px) {
+  #nav.nav .mtoggle {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    width: 42px !important;
+    height: 42px !important;
+    flex: 0 0 42px;
+    background: #fff !important;
+    color: #0b1220 !important;
+    border: 1px solid #cbd5e1 !important;
+    border-radius: 12px !important;
+    box-shadow: 0 2px 8px rgba(11, 18, 32, .16);
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+  #nav.nav .mtoggle .vmv-burger i {
+    background: #0b1220 !important;
+  }
+  #nav.nav .mtoggle:focus-visible {
+    outline: 3px solid #0052ff;
+    outline-offset: 3px;
+  }
+}
