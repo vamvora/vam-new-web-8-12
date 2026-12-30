@@ -1,0 +1,26 @@
+/* Keep the photographic hero lightweight on touch and lower-power devices. */
+html.vmv-lite .hero .grain,
+html.vmv-lite #hero #live,
+html.vmv-lite #hero #skyField,
+html.vmv-lite #hero #convexo,
+html.vmv-lite #hero #film,
+html.vmv-lite #hero #holdVideo,
+html.vmv-lite #hero #intro {
+  display: none !important;
+}
+
+@media (pointer: coarse), (max-width: 900px), (prefers-reduced-motion: reduce) {
+  #nav.nav::before,
+  #nav.nav {
+    -webkit-backdrop-filter: none !important;
+    backdrop-filter: none !important;
+  }
+  .hero .grain {
+    animation: none !important;
+    filter: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto !important; }
+}

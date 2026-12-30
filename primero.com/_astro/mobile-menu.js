@@ -41,7 +41,10 @@
     button.style.setProperty('--vmv-menu-ink', light ? '#0b1220' : '#ffffff');
   }
   function schedule() {
-    if (!pending) { pending = true; requestAnimationFrame(update); }
+    if (!pending) {
+      pending = true;
+      setTimeout(() => requestAnimationFrame(update), 120);
+    }
   }
   addEventListener('scroll', schedule, { passive: true });
   addEventListener('resize', schedule);
